@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Learning Match 3 - 英语消消乐</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>英语消消乐</h1>
+            <div class="game-info">
+                <div class="score">得分: <span id="score">0</span></div>
+                <div class="level">关卡: <span id="level">1</span></div>
+                <div class="timer">时间: <span id="timer">60</span>s</div>
+            </div>
+        </header>
+
+        <div class="game-area">
+            <div id="game-board" class="game-board"></div>
+            <div class="word-panel">
+                <h3>当前单词</h3>
+                <div id="current-word" class="current-word">-</div>
+                <div id="word-meaning" class="word-meaning">-</div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn" class="btn">开始游戏</button>
+            <button id="hint-btn" class="btn" disabled>提示</button>
+            <button id="shuffle-btn" class="btn" disabled>重排</button>
+        </div>
+
+        <div class="instructions">
+            <h3>游戏说明</h3>
+            <p>1. 点击相邻的单词进行交换</p>
+            <p>2. 匹配相同的单词或对应的中英文对</p>
+            <p>3. 在时间结束前达到目标分数</p>
+        </div>
+    </div>
+
+    <div id="game-over-modal" class="modal">
+        <div class="modal-content">
+            <h2 id="modal-title">游戏结束</h2>
+            <p id="modal-message"></p>
+            <button id="restart-btn" class="btn">重新开始</button>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
